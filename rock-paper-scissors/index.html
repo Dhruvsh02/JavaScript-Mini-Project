@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Rock-Paper-Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Rock-Paper-Scissor Game</h1>
+    <div class="name-container">
+        <input type="text" id="name-input" placeholder="Enter Your Name">
+        <button id="start-btn">Start Game</button>
+    </div>
+
+    <div class="game-area" style="display: none;">
+    <div class="score-container">
+        <h2 id="player-name">Player</h2>
+        <p>Score: <span id="user-score" >0</span></p>
+        <p>Computer Score: <span id="computer-score">0</span></p>
+    </div>
+    <div class="choices">
+        <div class="choice" id="rock">   
+            <img src="./images/rock.png">        
+        </div>
+        <div class="choice" id="paper">   
+            <img src="./images/paper.png">        
+        </div>
+        <div class="choice" id="scissors">   
+            <img src="./images/scissors.png">        
+        </div>
+    </div>
+    </div>
+
+    <div class="msg-container">
+        <p id="message">Make your move!</p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
